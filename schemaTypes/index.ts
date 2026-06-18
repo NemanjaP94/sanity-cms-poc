@@ -1,1 +1,3 @@
-export const schemaTypes = []
+import {store} from './store'
+
+export const schemaTypes = [store]
